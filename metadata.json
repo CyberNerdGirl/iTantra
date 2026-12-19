@@ -1,0 +1,6 @@
+{
+  "name": "iTantra",
+  "description": "Offline multilingual Indian STT/TTS walkie-talkie with sentence-boundary VAD, ultra-compressed packet streaming over Bluetooth, distress priority playback, and live benchmark suite.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

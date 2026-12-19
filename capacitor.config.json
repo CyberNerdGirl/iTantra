@@ -1,0 +1,9 @@
+{
+  "appId": "org.itantra.walkietalkie",
+  "appName": "iTantra",
+  "webDir": "dist",
+  "backgroundColor": "#F4F6F8",
+  "android": {
+    "allowMixedContent": false
+  }
+}
